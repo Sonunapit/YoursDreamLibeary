@@ -23,6 +23,9 @@ app.get("/", (req, res) => {
   });
 });
 
+console.log("ENV:", import.meta.env);
+console.log("API:", import.meta.env.VITE_API_URL);
+
 app.use("/api", routes);
 
 app.use(notFound);
