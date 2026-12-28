@@ -11,6 +11,11 @@ app.use(cors({ origin: env.clientUrl, credentials: true }));
 app.use(express.json({ limit: "100kb" }));
 app.use(cookieParser());
 
+app.use(cors({
+  origin: env.clientUrl,
+  credentials: true
+}));
+
 app.get("/", (req, res) => {
   res.status(200).json({
     success: true,
