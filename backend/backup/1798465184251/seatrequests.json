@@ -1,0 +1,34 @@
+[
+  {
+    "_id": {
+      "$oid": "6b31ef189ab4453c90c7a484"
+    },
+    "user": {
+      "$oid": "6b31ede74dfea0752db05e9a"
+    },
+    "seatNumber": {
+      "$numberInt": "5"
+    },
+    "shift": "FULL",
+    "gender": "male",
+    "status": "approved",
+    "expiresAt": {
+      "$date": {
+        "$numberLong": "1798607384290"
+      }
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798434584803"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798438289641"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  }
+]

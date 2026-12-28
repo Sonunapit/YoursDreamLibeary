@@ -1,0 +1,24 @@
+[
+  {
+    "_id": {
+      "$oid": "6b30ef0b4d1df0f4d542a6d7"
+    },
+    "name": "Admin",
+    "phone": "9835399092",
+    "passwordHash": "$2b$12$auokYYWWeaTRT2SjgnX0neJDrLwbddg0zIUyD7mvRr4L/ir232/dy",
+    "role": "admin",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798369035795"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798369035795"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  }
+]

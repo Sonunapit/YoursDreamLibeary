@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+html { scroll-behavior: smooth; }
+body { @apply bg-rose-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100; }
+.card { @apply rounded-2xl border border-white/40 bg-white/70 p-5 shadow-sm backdrop-blur dark:border-white/10 dark:bg-white/5; }
+.btn { @apply inline-block cursor-pointer rounded-full bg-fuchsia-900 px-5 py-2.5 font-semibold text-white hover:bg-fuchsia-800; }
+.field { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 dark:border-slate-700 dark:bg-slate-900; }
+.grid-cards { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3; }
+@theme { --color-pink: #fbe4ec; --color-plum: #6b2160; }
+.dark .app-area .bg-pink { background: #3b1738; }
+.app-area h2 { @apply mb-3 text-xl font-extrabold; }
+.app-area input, .app-area select { @apply w-full rounded-xl border border-plum/30 bg-white px-3 py-2 text-slate-900; }
+.app-area button { @apply cursor-pointer rounded-full bg-plum px-4 py-2 font-semibold text-white disabled:opacity-50; }

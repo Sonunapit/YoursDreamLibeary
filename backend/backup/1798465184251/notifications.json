@@ -1,0 +1,25 @@
+[
+  {
+    "_id": {
+      "$oid": "6b322c89163e3d1835e2edaf"
+    },
+    "user": {
+      "$oid": "6b31ede74dfea0752db05e9a"
+    },
+    "type": "fee_paid",
+    "message": "Fee Rs 700 received (Cash)",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798450313679"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798450313679"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  }
+]

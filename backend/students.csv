@@ -1,0 +1,56 @@
+﻿studentName,fatherName,phone,gender,dob,address,admissionNo,admissionDate,seatNumber,shift,status,leftDate,monthlyFee,securityMoney,password
+Banti Kumar Saw,Jethu saw,8987603323,male,8/10/2003,Jhagrahibad,197478098,26/02/2025,33,FIRST,active,,500,0,'@Banti
+Vishal Kumar Mahato,Mr. Gopi chnad mahato,9835875937,male,18/08/2002,Kunjee,197478195,27/08/2025,3,FIRST,active,,500,100,'@Vishal
+Shailen Kumar Rawani,Ayan Kumar Rawani,6200510750,male,31/05/2003,Dharmabandh Basti,197478300,27/11/26,13,FIRST,active,,500,0,'@Shailen
+Suhani Kumari,Mr. Siddheshwar Goswami,6206678192,female,8/7/2007,Mahuda More,197478292,27/07/2026,42,FULL,active,,600,0,'@Suhani
+Rahul Kumar,Basudev Ravidas,9835402085,male,24/11/2002,Dhowatand Basti,197478294,20/08/2026,27,FIRST,active,,500,0,'@Rahul
+Raja Kumar Ram,Binod Ravidas,9508010132,male,3/12/2004,Dhowatand Basti,197478268,20/05/2026,26,FIRST,active,,500,0,'@Raju
+Pramod Gorai,jitu Gorai,9263183065,male,19/03/2011,Pipratand,197478308,19/11/2026,6,FIRST,active,,500,0,'@Pramod
+Ankit Kumar pandey,Jolesh Kumar pandey,9113492218,male,4/1/2008,Pipratand,197478108,16/09/2026,11,SECOND,active,,500,0,'@Ankit
+Nitin Kumar Rawani,Rajkumar Rawani,9955824271,male,26/09/2006,Bhurungia Basti,197478149,15/05/2025,19,FIRST,active,,500,0,'@Nitin
+Nikhil Kumar Rawani,Rajkumar Rawani,6206246721,male,3/7/2004,Bhurungia Basti,197478148,16/09/2025,5,FIRST,active,,500,0,'@Nikhil
+Suraj Kumar,Dhiran Mahato,9341484130,male,23/01/2006,Nagda Basti,197478207,14/05/2026,16,FIRST,active,,500,0,'@Suraj
+Nawal Kumar Rawani,Bhuneshwar rawani,7766821339,male,9/2/1998,Pandua Bhitha Madhuban,197478131,29/05/2025,14,FULL,active,,700,100,'@Nawal
+Abhinath Kalindi,Ramnath kalindi,9905347895,male,17/04/2004,Pipratand,197478025,24/11/2024,38,FIRST,active,,500,100,'@Abhinath
+Shankar Kumar Mahato,Kishor Kumar Mahato,9334656223,male,15/12/2007,Aadhari Modidih,197478171,5/10/2025,32,FIRST,active,,500,100,'@Shankar
+Anuj Goswami,Dhanush Dhari Goswami,8102344722,male,5/1/2002,Kalyanpur,197478050,22/12/2024,24,FIRST,active,,500,100,'@Anuj8102
+Vijay Kumar mahato,Bhim Mahato,7004093017,male,1/2/1999,Jamdiha Lohapatti,197478184,25/07/2025,32,FULL,active,,700,100,'@Vijay
+Sunny Kumar Paswan,Ram Naresh Paswan,7352170754,male,3/1/1998,Bhurungia Basti,197478057,21/05/2026,31,FIRST,active,,500,0,'@Sunny
+Lakhmi Kumari,nandhkishor Mahato,7061021686,female,22/01/2006,Lohapitti,197478158,22/03/2026,44,FULL,active,,600,0,'@Laxmi7061
+Ashish Kumar Singh,Deep Narayan Singh,7970266066,male,12/8/2005,Kanchrra,197478309,27/11/2026,35,FIRST,active,,500,0,'@Ashish7970
+Chhotu Kumar Rawani,Bhagirath Rawani,7488015469,male,10/4/2001,Kanchrra,197478283,20/06/2026,22,FULL,active,,700,0,'@Chhotu7488
+Deepanshu Kumari,Kanhaiya Mahato,7325079915,female,14/05/2000,Lohapitti,197478261,21/04/2026,45,FULL,active,,600,0,'@Deepanshu
+Rohit Kumar Rawani,Gangadhar Rawani,7492066915,male,1/3/2001,Bhurungia Basti,197478089,14/02/2025,5,SECOND,active,,500,0,'@Rohit7492
+Lakhmi Mahato,Bhagirath Mahato,7903111204,female,18/03/1993,Lohapitti,197478237,14/10/2026,43,SECOND,active,,500,0,'@Laxmi7903
+Dhairya Kumar Gupta,Pankaj Kumar Gupta,9229568960,male,3/10/2010,Mahuda More,197478305,23/10/2026,12,FULL,active,,700,0,'@Dhairya
+Anuj Mahato,Biru lal Mahato,7856960480,male,29/07/2008,Pipratand,197478005,18/11/2024,8,FIRST,active,,500,0,'@Anuj7856
+Rukhshar Khatoon,MD Lukman Ansari,9334649732,female,1/1/2006,Simatand ,197478042,18/12/2024,54,FULL,active,,600,0,'@Rukhshar
+Dhaneshwar Kumar Mahato,Mohan Mahato,7667944670,male,5/1/2001,Telmocho,197478236,24/12/26,7,SECOND,active,,500,0,'@Dhaneshwar
+Aman Kumar Singh,Ramashankar Singh,9507207744,male,6/7/2007,Mahuda More,197478030,24/12/2026,26,FIRST,active,,500,0,'@Aman9507
+Saksham Kumar Singh,Surendra Kumar Singh,9234557508,male,23/10/2007,Mahuda More,197478028,24/12/26,26,FIRST,active,,500,0,'@Saksham 
+Amar Kumar Mahato,Khagpati Mahato,9661140839,male,13/06/2007,Pipratand,197478088,22/12/2026,21,FIRST,active,,500,0,'@Amar9661
+Nitu Kumari,Keshaw Rawani,9263811041,female,10/12/2002,Bhurungia Basti,197478130,15/08/2025,50,FULL,active,,600,0,'@Nitu
+Rounak Kumar Rawani,Keshaw Rawani,9263811041,male,8/4/2009,Bhurungia Basti,197478216,16/06/2026,36,FULL,active,,500,0,'@Rounok
+Lakhan Das,Ghaltu Das,8252086015,male,25/05/1998,Bansjora ,197478180,18/12/2026,,SECOND,active,,500,0,'@Lakhan
+Abhishek Kumar Mahato,Shibu Prasad Mahato,9341187997,male,25/12/2003,Nawagarh,197478068,13/10/2025,34,FIRST,active,,500,0,'@abhishek
+Uttam Kumar Mahato,Jaidev Mahato,6202341781,male,2/12/1999,Pathargaria,197478226,12/5/2026,4,FIRST,active,,500,0,'@Uttam
+Krushna kumar Rawani,Basudev Rawani,9234451515,male,22/05/2007,Bhurungia Basti,197478312,15/12/2026,23,FIRST,active,,500,0,'@Krishna
+Dablu Kumar Mahato,Maheshwar Mahato,9835062353,male,1/6/2003,Modidih,197478298,8/9/2026,7,FIRST,active,,500,0,'@Dablu
+Md Wasif,Hafis sohrab,9155127440,male,4/4/1998,Kandra Basti,197478116,10/4/2025,15,FIRST,active,,500,0,'@Wasif
+Ashish Kumar Rawani,Lakhindra Rawani,9905338450,male,3/8/2004,Bhurungia Basti,197478311,14/12/2026,29,FIRST,active,,500,0,'@Ashish9905
+Nisha Kumari,Manoj Kumar Gorai,9060502456,female,9/11/2003,Telmocho,197478303,5/10/2026,51,FULL,active,,600,0,'@Nisha9060
+Shobha Kumari,Keshaw Rawani,9798660400,female,4/3/2007,Bhurungia Basti,197478078,7/4/2025,48,FULL,active,,600,0,'@Shobha
+Mamta Kumari,Vijay Kuamr Manjhi,7903998189,female,23/11/2005,Lohapitti,197478270,12/5/2026,41,FULL,active,,600,0,'@Mamta
+Priyanka Kumari,Dwarika parsad Rawani,7255971209,female,6/8/2007,Bhurungia Basti,197478176,6/7/2025,46,FULL,active,,600,100,'@Priyanka
+Ashish Kumar mahato,Kalichran Mahato,8709829490,male,12/3/2000,Pathargaria,197478008,2/5/2026,10,FIRST,active,,500,0,'@Ashish8709
+kuldeep Prasad,Bhikhu Mahato,9122478884,male,3/7/1998,Modidih,197478247,05/06/202,6,SECOND,active,,500,0,'@Kuldeep
+Vivek Kumar Mahato,Vijay Kumar Mahato,6299958763,male,8/6/2005,Madhuban,197478301,8/6/2005,6,FULL,active,,700,0,'@Vivek6299
+Kumkum Kumari,Ashutosh Mahato,8603447192,female,7/3/2008,Lohapitti,197478200,1/10/2025,47,FIRST,active,,500,0,'@Kumkum
+Amit Kumar Mahato ,Prakash Mahato,8210693067,male,,Nagda Basti,197478228,4/1/2026,17,FIRST,active,,500,0,'@Amit8210
+Vivek Kumar Mahato,Ajay Mahato,9798793157,male,,Bansjdra,197478178,28/07/2025,11,FIRST,active,,500,0,'@Vivek9798
+Abhay kuamr Rawani,Mukesh Rawani,9142655079,male,31/05/2005,Bhurungia Basti,197478206,2/12/2026,37,FIRST,active,,500,0,'@Abhay
+Ravi Kumar Mahato,Dulal Mahato,9798513674,male,5/1/2003,Telmocho,197478070,30/11/2026,2,FIRST,active,,500,0,'@Ravi9798
+Varsha Kumari,Umesh Rawani,9798235877,female,14/10/2007,Bhurungia Basti,197478275,29/05/2026,43,FIRST,active,,500,0,'@Varsha
+Gourav Kumar Singh,Raj Kumar Singh,6205084713,male,20/07/2000,Hathudih,197478255,28/11/2026,37,SECOND,active,,500,0,'@Gourav6205
+Vinay Kumar Mahato,Kritibas Mahato,9693699346,male,15/2/2000,lututand,197478310,28/11/2026,20,FIRST,active,,500,0,'@Vinay9693
+Nayan Das,Santosh Das,7717724117,male,11/6/2004,Phularitand,197478241,1/12/2026,18,FIRST,active,,500,0,'@Nayan7717

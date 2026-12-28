@@ -1,0 +1,36 @@
+[
+  {
+    "_id": {
+      "$oid": "6b322c89163e3d1835e2edae"
+    },
+    "admission": {
+      "$oid": "6b31fd913b991d8d9ad60c81"
+    },
+    "month": {
+      "$numberInt": "1"
+    },
+    "amount": {
+      "$numberInt": "700"
+    },
+    "mode": "Cash",
+    "paidOn": {
+      "$date": {
+        "$numberLong": "1798416000000"
+      }
+    },
+    "reference": "",
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798450313482"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798450313482"
+      }
+    },
+    "__v": {
+      "$numberInt": "0"
+    }
+  }
+]

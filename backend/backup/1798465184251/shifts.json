@@ -1,0 +1,104 @@
+[
+  {
+    "_id": {
+      "$oid": "6b30fe6ca499bf58b2a4d1ee"
+    },
+    "code": "FIRST",
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798372966419"
+      }
+    },
+    "endTime": "14:00",
+    "halves": [
+      {
+        "$numberInt": "1"
+      }
+    ],
+    "name": "1st Shift",
+    "priceBoys": {
+      "$numberInt": "500"
+    },
+    "priceGirls": {
+      "$numberInt": "500"
+    },
+    "startTime": "08:00",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798438562788"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b30fe6ca499bf58b2a4d1ef"
+    },
+    "code": "SECOND",
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798372967128"
+      }
+    },
+    "endTime": "20:00",
+    "halves": [
+      {
+        "$numberInt": "2"
+      }
+    ],
+    "name": "2nd Shift",
+    "priceBoys": {
+      "$numberInt": "500"
+    },
+    "priceGirls": {
+      "$numberInt": "500"
+    },
+    "startTime": "14:00",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798438566472"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b30fe6ca499bf58b2a4d1f0"
+    },
+    "code": "FULL",
+    "__v": {
+      "$numberInt": "0"
+    },
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1798372967228"
+      }
+    },
+    "endTime": "20:00",
+    "halves": [
+      {
+        "$numberInt": "1"
+      },
+      {
+        "$numberInt": "2"
+      }
+    ],
+    "name": "Full Shift",
+    "priceBoys": {
+      "$numberInt": "700"
+    },
+    "priceGirls": {
+      "$numberInt": "600"
+    },
+    "startTime": "08:00",
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1798438564568"
+      }
+    }
+  }
+]
