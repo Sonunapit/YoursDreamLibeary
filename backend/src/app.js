@@ -11,6 +11,13 @@ app.use(cors({ origin: env.clientUrl, credentials: true }));
 app.use(express.json({ limit: "100kb" }));
 app.use(cookieParser());
 
+app.get("/", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "YourDreamLibrary Backend is running 🚀"
+  });
+});
+
 app.use("/api", routes);
 
 app.use(notFound);
