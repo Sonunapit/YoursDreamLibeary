@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Section } from '../components/ui.jsx';
-import { facilities, faqs, gallery, site, testimonials } from '../data/site.js';
+import { facilities, faqs, site, testimonials } from '../data/site.js';
+import PhotoGallery from '../components/site/PhotoGallery.jsx';
 import { team } from '../data/team.js';
 import EnquiryForm from '../features/enquiry/EnquiryForm.jsx';
 import { useLibrary } from '../hooks/useLibrary.js';
@@ -30,13 +31,10 @@ export const Facilities = () => (
   </Section>
 );
 
+
 export const Gallery = () => (
   <Section title="Gallery">
-    <div className="columns-2 gap-4 md:columns-3">
-      {gallery.map((g, i) => (
-        <figure key={g} className={`mb-4 flex break-inside-avoid items-end rounded-3xl bg-plum p-5 font-semibold text-white ${i % 3 ? 'h-44' : 'h-64'}`}><figcaption>{g}</figcaption></figure>
-      ))}
-    </div>
+    <PhotoGallery />
   </Section>
 );
 
