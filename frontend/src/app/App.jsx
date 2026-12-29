@@ -3,6 +3,7 @@ import { Navigate, useNavigate } from 'react-router-dom';
 import { me, logout as logoutApi } from '../features/auth/api.js';
 import { Route, Routes } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
+import DeveloperCredit from '../components/site/DeveloperCredit.jsx';
 
 const Home = lazy(() => import('../pages/Home.jsx'));
 const page = (name) => lazy(() => import('../pages/sections.jsx').then((m) => ({ default: m[name] })));
@@ -27,17 +28,20 @@ export default function App() {
   // session check hone tak protected page redirect nahi karte
   const only = (role, el) => (user === undefined ? <p className="p-6">Loading…</p>
     : user?.role === role ? <AppArea>{el}</AppArea> : <Navigate to="/login" />);
-  return (
-    <Routes>
-      <Route element={<Layout user={user} dash={dash} logout={logout} />}>
-        <Route path="seats" element={<AppArea><Seats user={user} /></AppArea>} />
-        <Route path="login" element={user ? <Navigate to={dash} /> : <AppArea><Auth onLogin={setUser} /></AppArea>} />
-        <Route path="student" element={only('student', <Student />)} />
-        <Route path="admin" element={only('admin', <Admin />)} />
-        <Route path="admin/settings" element={only('admin', <Settings />)} />
-        <Route index element={<Home />} />
-        {routes.map(([path, Page]) => <Route key={path} path={path} element={<Page />} />)}
-      </Route>
-    </Routes>
+    return (
+    <>
+      <Routes>
+        <Route element={<Layout user={user} dash={dash} logout={logout} />}>
+          <Route path="seats" element={<AppArea><Seats user={user} /></AppArea>} />
+          <Route path="login" element={user ? <Navigate to={dash} /> : <AppArea><Auth onLogin={setUser} /></AppArea>} />
+          <Route path="student" element={only('student', <Student />)} />
+          <Route path="admin" element={only('admin', <Admin />)} />
+          <Route path="admin/settings" element={only('admin', <Settings />)} />
+          <Route index element={<Home />} />
+          {routes.map(([path, Page]) => <Route key={path} path={path} element={<Page />} />)}
+        </Route>
+      </Routes>
+      <DeveloperCredit />
+    </>
   );
 }
